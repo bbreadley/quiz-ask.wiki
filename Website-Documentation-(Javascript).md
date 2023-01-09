@@ -4,7 +4,8 @@
 
 ## Initializing Variables
 
-`const body = document.getElementById("mainBody")
+```js
+const body = document.getElementById("mainBody")
 const mainTitle = document.getElementById("mainTitle")
 const answerButton = document.getElementById("answers");
 const startBtn = document.getElementById("startButton");
@@ -25,4 +26,8 @@ const questionsList = [
     ["5. >++++[<+++++++>-]<+.", "Rust", "Cheese", "Brainf***", "Symbol Language"]
 ];
 const answer = ["ans-3", "ans-1", "ans-2", "ans-4", "ans-3"];
-`
+```
+
+From this block of code, the constant `(const)` are DOM elements taken from the HTML to be manipulated via javascript magic. The HTML file contains elements with assigned IDs from which we can access it through `document.getElementById()`.
+
+The regular variables `(var)` are counters. `currentQuestion` is for us to know what question we are currently at. This variable is also used to access the array `questionsList[]` just below it. `maxQuestion` is an input by the programmer to indicate how many questions are in the question list array. Both the variables will be used to start, display and stop the quiz. `marks` is to count how many marks a user has gathered throughout the quiz.
